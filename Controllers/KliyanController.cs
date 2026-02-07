@@ -2,10 +2,12 @@ using Microsoft.AspNetCore.Mvc;
 using MyApi.Models;
 using MyApi.Data;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Authorization;
 
 
 namespace MyApi.Controllers
 {
+    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class KliyanController : ControllerBase
