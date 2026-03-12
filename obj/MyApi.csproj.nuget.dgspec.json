@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Agnus Dei Gabriel\\database\\myapi\\MyApi.csproj": {}
+    "C:\\Users\\AgnusDeiGabriel\\database_efcore\\MyApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Agnus Dei Gabriel\\database\\myapi\\MyApi.csproj": {
+    "C:\\Users\\AgnusDeiGabriel\\database_efcore\\MyApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Agnus Dei Gabriel\\database\\myapi\\MyApi.csproj",
+        "projectUniqueName": "C:\\Users\\AgnusDeiGabriel\\database_efcore\\MyApi.csproj",
         "projectName": "MyApi",
-        "projectPath": "C:\\Users\\Agnus Dei Gabriel\\database\\myapi\\MyApi.csproj",
-        "packagesPath": "C:\\Users\\Agnus Dei Gabriel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Agnus Dei Gabriel\\database\\myapi\\obj\\",
+        "projectPath": "C:\\Users\\AgnusDeiGabriel\\database_efcore\\MyApi.csproj",
+        "packagesPath": "C:\\Users\\AgnusDeiGabriel\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\AgnusDeiGabriel\\database_efcore\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Agnus Dei Gabriel\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\AgnusDeiGabriel\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -95,7 +94,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

@@ -68,6 +68,20 @@ namespace MyApi.Controllers
 
             return Ok(kliyan);
         }
+
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteKliyan(int id)
+        {
+            var kliyan = await _context.Kliyans.FindAsync(id);
+            if (kliyan == null)
+            {
+                return NotFound();
+            }
+
+            _context.Kliyans.Remove(kliyan);
+            await _context.SaveChangesAsync();
+            return NoContent();
+        }
     }
 }   
     
